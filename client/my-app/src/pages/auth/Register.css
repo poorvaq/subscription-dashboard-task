@@ -1,0 +1,35 @@
+.register-wrapper {
+  min-height: 100vh;
+  background: #f5f7fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.register-card {
+  width: 380px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.logo-box {
+  width: 36px;
+  height: 36px;
+  background: #2563eb;
+  border-radius: 6px;
+}
+
+.primary-btn {
+  background-color: #2563eb !important;
+  border: none !important;
+}
+
+.primary-btn:hover {
+  background-color: #1e4ed8 !important;
+}
+
+.signin-link {
+  color: #2563eb;
+  cursor: pointer;
+}
